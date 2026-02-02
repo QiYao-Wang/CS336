@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# uv
+.python-version
+
+# Pytest
+.pytest_cache/
+.cache/
+htmlcov/
+.tox/
+.noseresults/
+nosetests.xml
+coverage.xml
+*.cover
+.coverage
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+.qoder-server/
+.config
+
+# Blogs
+blogs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Notebooks
+.ipynb_checkpoints
+
+# Logs
+*.log
+
+# Data & Models (Common patterns for ML)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.h5
+data/
+outputs/
+checkpoint-*/
+
+fixtures/
